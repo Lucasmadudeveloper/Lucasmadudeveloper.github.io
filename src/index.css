@@ -168,12 +168,24 @@ a:hover {
 }
 
 .header__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--text-strong);
 }
 
-.header__logo span {
+.header__logo:hover {
+  color: var(--text-strong);
+}
+
+.header__logo svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.header__logo-text span {
   color: var(--accent);
 }
 
@@ -234,6 +246,25 @@ a:hover {
   color: var(--accent);
   font-weight: 600;
   margin-bottom: 8px;
+}
+
+/* Texto à esquerda e foto à direita. */
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero__photo {
+  width: clamp(220px, 28vw, 340px);
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  /* Moldura azul deslocada atrás da foto. */
+  box-shadow: 14px 14px 0 var(--accent-soft), 14px 14px 0 1px var(--accent);
 }
 
 .hero__name {
@@ -625,6 +656,18 @@ a.card:hover {
 
   .section {
     padding: 56px 0;
+  }
+
+  /* No celular, a foto fica em cima do texto e menor. */
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero__photo {
+    order: -1;
+    width: 180px;
+    box-shadow: 8px 8px 0 var(--accent-soft), 8px 8px 0 1px var(--accent);
   }
 
   /* Grades de duas colunas viram uma coluna só no celular. */

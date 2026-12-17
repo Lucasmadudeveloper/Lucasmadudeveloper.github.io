@@ -20,6 +20,7 @@ export const pt = {
     viewProjects: 'Ver projetos',
     contact: 'Contato',
     downloadCv: 'Baixar currículo',
+    photoAlt: 'Foto de Lucas Madureira sorrindo',
   },
   about: {
     title: 'Sobre mim',

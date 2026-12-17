@@ -21,6 +21,7 @@ export const en: Translations = {
     viewProjects: 'View projects',
     contact: 'Contact',
     downloadCv: 'Download résumé',
+    photoAlt: 'Photo of Lucas Madureira smiling',
   },
   about: {
     title: 'About me',

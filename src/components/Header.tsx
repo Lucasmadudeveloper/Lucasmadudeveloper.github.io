@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useLanguage } from '../i18n/useLanguage'
 import { LanguageToggle } from './LanguageToggle'
+import { Logo } from './Logo'
 import { ThemeToggle } from './ThemeToggle'
 
 export function Header() {
@@ -21,7 +22,10 @@ export function Header() {
     <header className="header">
       <div className="container header__inner">
         <a href="#inicio" className="header__logo">
-          Lucas<span>.dev</span>
+          <Logo size={30} />
+          <span className="header__logo-text">
+            Lucas<span>.dev</span>
+          </span>
         </a>
 
         <nav
