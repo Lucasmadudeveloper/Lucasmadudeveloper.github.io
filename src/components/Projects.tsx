@@ -50,6 +50,18 @@ export function Projects() {
           </div>
         </div>
 
+        {/* Convite para testar a versão publicada na OutSystems */}
+        <div className="demo">
+          <div>
+            <h4>{p.fittrack.demo.title}</h4>
+            <p>{p.fittrack.demo.text}</p>
+            <p className="demo__note">{p.fittrack.demo.note}</p>
+          </div>
+          <a className="button" href={profile.fittrackDemoUrl} target="_blank" rel="noreferrer">
+            {p.fittrack.demo.button} ↗
+          </a>
+        </div>
+
         <div className="project__footer">
           <TechList items={projectTech.fittrack} />
           <a href={repoUrl('fittrack-outsystems')} target="_blank" rel="noreferrer">

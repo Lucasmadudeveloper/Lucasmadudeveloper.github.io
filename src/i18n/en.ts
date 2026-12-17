@@ -86,6 +86,12 @@ export const en: Translations = {
         'Totals recalculated automatically on every change',
         'Profile with division, target race time and photo',
       ],
+      demo: {
+        title: 'Try FitTrack live',
+        text: 'The app is published and open for testing: create an account on the login screen, log a workout and explore freely.',
+        note: "Demo version hosted on OutSystems' free personal environment. The first load may take a few seconds, and any data you enter is for testing only. The app's interface is in Portuguese.",
+        button: 'Open FitTrack',
+      },
     },
     portfolio: {
       name: 'This portfolio',

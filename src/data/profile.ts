@@ -12,6 +12,7 @@ export const profile = {
   // Arquivos da pasta public/ ficam na raiz do site.
   cvUrl: '/cv/Lucas_Madureira_CV.pdf',
   fittrackVideoUrl: '/videos/fittrack-demo.mp4',
+  fittrackDemoUrl: 'https://personal-jsn6tju7.outsystemscloud.com/FitTrack_UI/Login',
 }
 
 export function repoUrl(name: string) {

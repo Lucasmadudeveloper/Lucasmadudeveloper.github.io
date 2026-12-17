@@ -85,6 +85,12 @@ export const pt = {
         'Totais recalculados automaticamente a cada alteração',
         'Perfil com divisão, tempo-alvo de prova e foto',
       ],
+      demo: {
+        title: 'Teste o FitTrack ao vivo',
+        text: 'O app está publicado e aberto para testes: crie sua conta na tela de login, cadastre um treino e navegue à vontade.',
+        note: 'Versão de demonstração hospedada no ambiente pessoal (gratuito) da OutSystems. O primeiro acesso pode levar alguns segundos, e os dados cadastrados servem apenas para teste.',
+        button: 'Abrir o FitTrack',
+      },
     },
     portfolio: {
       name: 'Este portfólio',
