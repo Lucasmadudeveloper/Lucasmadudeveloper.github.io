@@ -196,6 +196,25 @@ a:hover {
   color: var(--accent);
 }
 
+/* Botão PT | EN: mais largo que os outros, idioma ativo em azul. */
+.lang-button {
+  width: auto;
+  gap: 6px;
+  padding: 0 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* No hover, só a borda fica azul, para o idioma ativo continuar visível. */
+.lang-button:hover {
+  color: var(--text);
+}
+
+.lang-button__active {
+  color: var(--accent);
+}
+
 /* O botão de menu (☰) só aparece no celular. */
 .menu-button {
   display: none;

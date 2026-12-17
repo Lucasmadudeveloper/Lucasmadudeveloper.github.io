@@ -1,17 +1,20 @@
 import { useTheme } from '../hooks/useTheme'
+import { useLanguage } from '../i18n/useLanguage'
 
 // Botão que alterna entre tema claro e escuro.
 export function ThemeToggle() {
   const { theme, toggleTheme } = useTheme()
+  const { t } = useLanguage()
   const isDark = theme === 'dark'
+  const label = isDark ? t.a11y.toLightTheme : t.a11y.toDarkTheme
 
   return (
     <button
       type="button"
       className="icon-button"
       onClick={toggleTheme}
-      aria-label={isDark ? 'Ativar tema claro' : 'Ativar tema escuro'}
-      title={isDark ? 'Tema claro' : 'Tema escuro'}
+      aria-label={label}
+      title={label}
     >
       {isDark ? <SunIcon /> : <MoonIcon />}
     </button>

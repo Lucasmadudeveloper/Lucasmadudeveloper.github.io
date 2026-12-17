@@ -1,18 +1,21 @@
 import { useState } from 'react'
+import { useLanguage } from '../i18n/useLanguage'
+import { LanguageToggle } from './LanguageToggle'
 import { ThemeToggle } from './ThemeToggle'
 
-// Itens do menu: o "id" é o mesmo id da seção na página (âncora #id).
-const NAV_ITEMS = [
-  { id: 'sobre', label: 'Sobre' },
-  { id: 'habilidades', label: 'Habilidades' },
-  { id: 'projetos', label: 'Projetos' },
-  { id: 'experiencia', label: 'Experiência' },
-  { id: 'contato', label: 'Contato' },
-]
-
 export function Header() {
+  const { t } = useLanguage()
   // Controla se o menu está aberto no celular.
   const [menuOpen, setMenuOpen] = useState(false)
+
+  // Itens do menu: o "id" é o mesmo id da seção na página (âncora #id).
+  const navItems = [
+    { id: 'sobre', label: t.nav.about },
+    { id: 'habilidades', label: t.nav.skills },
+    { id: 'projetos', label: t.nav.projects },
+    { id: 'experiencia', label: t.nav.experience },
+    { id: 'contato', label: t.nav.contact },
+  ]
 
   return (
     <header className="header">
@@ -24,9 +27,9 @@ export function Header() {
         <nav
           id="menu"
           className={menuOpen ? 'nav nav--open' : 'nav'}
-          aria-label="Menu principal"
+          aria-label={t.a11y.mainMenu}
         >
-          {NAV_ITEMS.map((item) => (
+          {navItems.map((item) => (
             <a
               key={item.id}
               href={`#${item.id}`}
@@ -38,6 +41,7 @@ export function Header() {
         </nav>
 
         <div className="header__actions">
+          <LanguageToggle />
           <ThemeToggle />
           <button
             type="button"
@@ -45,7 +49,7 @@ export function Header() {
             onClick={() => setMenuOpen(!menuOpen)}
             aria-expanded={menuOpen}
             aria-controls="menu"
-            aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
+            aria-label={menuOpen ? t.a11y.closeMenu : t.a11y.openMenu}
           >
             {menuOpen ? '✕' : '☰'}
           </button>
