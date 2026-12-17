@@ -6,7 +6,6 @@ const GITHUB_USER = 'Lucasmadudeveloper'
 export const profile = {
   name: 'Lucas Madureira',
   email: 'lucasmadudeveloper@gmail.com',
-  phoneDisplay: '(31) 99288-0137',
   whatsappUrl: 'https://wa.me/5531992880137',
   linkedinUrl: 'https://www.linkedin.com/in/lucas-madureira-753a1a254/',
   githubUrl: `https://github.com/${GITHUB_USER}`,

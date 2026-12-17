@@ -397,18 +397,6 @@ a.card:hover {
   gap: 20px;
 }
 
-.learning {
-  margin-top: 24px;
-  padding: 16px 20px;
-  border-left: 4px solid var(--accent);
-  border-radius: 4px;
-  background: var(--accent-soft);
-}
-
-.learning strong {
-  color: var(--text-strong);
-}
-
 /* Projetos */
 .project {
   display: grid;

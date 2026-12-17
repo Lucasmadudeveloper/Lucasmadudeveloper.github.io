@@ -16,7 +16,7 @@ export const pt = {
     greeting: 'Olá, eu sou',
     role: 'Desenvolvedor de Software · OutSystems · .NET · React · Node.js',
     tagline:
-      'Crio aplicações corporativas com OutSystems e agora também com React, TypeScript e Node.js, sempre com foco em resolver problemas reais do negócio.',
+      'Desenvolvo aplicações corporativas com OutSystems, React, TypeScript e Node.js, sempre com foco em resolver problemas reais do negócio.',
     viewProjects: 'Ver projetos',
     contact: 'Contato',
     downloadCv: 'Baixar currículo',
@@ -26,7 +26,7 @@ export const pt = {
     paragraphs: [
       'Sou desenvolvedor de software em Belo Horizonte (MG), formado em Análise e Desenvolvimento de Sistemas pelo Centro Universitário UNA. Trabalho com desenvolvimento, evolução e manutenção de aplicações corporativas em OutSystems (Traditional, Reactive e Mobile), com SQL, integrações de APIs e desenvolvimento web.',
       'Antes da tecnologia, passei anos em gestão de negócios, vendas e liderança de equipe. Essa bagagem me ajuda a entender o problema do cliente antes de escrever a primeira linha de código.',
-      'Também uso Inteligência Artificial no dia a dia do desenvolvimento: integro modelos e ferramentas por APIs e por MCP (Model Context Protocol) e monto fluxos de trabalho apoiados por IA. Agora estou expandindo para o high-code com React, TypeScript e Node.js, e este site é parte dessa jornada.',
+      'Também uso Inteligência Artificial no dia a dia do desenvolvimento: integro modelos e ferramentas por APIs e por MCP (Model Context Protocol) e monto fluxos de trabalho apoiados por IA. Além do low-code, desenvolvo em high-code com React, TypeScript, Node.js e .NET.',
     ],
     highlights: [
       { value: '3 anos', label: 'desenvolvendo com OutSystems' },
@@ -58,15 +58,13 @@ export const pt = {
         items: ['Git e GitHub', 'Metodologias ágeis', 'Regras de negócio', 'Documentação técnica'],
       },
     ],
-    learningTitle: 'Estudando agora',
-    learning: 'React, TypeScript, Node.js e Vite, na prática, construindo projetos como este site.',
   },
   projects: {
     title: 'Projetos',
     featured: 'Projeto em destaque',
     techLabel: 'Tecnologias',
     storyLabel: 'Como foi construir',
-    learnedLabel: 'O que aprendi',
+    highlightsLabel: 'Destaques técnicos',
     repoLink: 'Ver no GitHub',
     videoCaption: 'Demonstração do FitTrack em funcionamento.',
     videoFallback: 'Seu navegador não conseguiu reproduzir o vídeo.',
@@ -88,16 +86,16 @@ export const pt = {
       ],
     },
     portfolio: {
-      name: 'Este portfólio: minha jornada no high-code',
+      name: 'Este portfólio',
       summary:
-        'Este site é ao mesmo tempo meu currículo e meu projeto de estudo em React, TypeScript e Vite. Construí em etapas curtas, com cada passo versionado no Git, para aprender a linguagem de verdade e compartilhar o que estou aprendendo.',
-      learned: [
-        'Criar e rodar um projeto com Vite',
-        'Componentes React reutilizáveis com props tipadas em TypeScript',
-        'Estado com useState e efeitos com useEffect',
-        'Hooks próprios, como o de tema claro e escuro',
-        'Context API para o site em português e inglês',
-        'CSS com variáveis, temas e layout responsivo',
+        'Site pessoal bilíngue que reúne meu currículo e meus projetos, desenvolvido do zero com React, TypeScript e Vite, versionado com Git e publicado no GitHub Pages.',
+      highlights: [
+        'Componentes React reutilizáveis, com props tipadas em TypeScript',
+        'Site em português e inglês com Context API, sem bibliotecas extras',
+        'Tema claro e escuro com hook próprio e preferência salva',
+        'Layout responsivo com CSS puro e variáveis',
+        'Build com Vite e publicação no GitHub Pages',
+        'Acessibilidade: navegação por teclado e rótulos para leitores de tela',
       ],
     },
     othersTitle: 'Outros projetos no GitHub',
@@ -171,6 +169,7 @@ export const pt = {
     text: 'Estou aberto a novas oportunidades como desenvolvedor OutSystems ou Full Stack. Vamos conversar?',
     email: 'E-mail',
     whatsapp: 'WhatsApp',
+    whatsappAction: 'Enviar mensagem',
     linkedin: 'LinkedIn',
     github: 'GitHub',
     cv: 'Currículo (PDF, em português)',

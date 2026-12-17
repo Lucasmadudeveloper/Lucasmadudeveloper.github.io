@@ -58,13 +58,13 @@ export function Projects() {
         </div>
       </article>
 
-      {/* Este portfólio: o projeto de estudo em React + TypeScript */}
+      {/* Este portfólio: o site em React + TypeScript */}
       <article className="project card">
         <h3>{p.portfolio.name}</h3>
         <p>{p.portfolio.summary}</p>
-        <h4>{p.learnedLabel}</h4>
+        <h4>{p.highlightsLabel}</h4>
         <ul className="checklist checklist--columns">
-          {p.portfolio.learned.map((item) => (
+          {p.portfolio.highlights.map((item) => (
             <li key={item}>{item}</li>
           ))}
         </ul>

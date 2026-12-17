@@ -18,9 +18,6 @@ export function Skills() {
           </div>
         ))}
       </div>
-      <p className="learning">
-        <strong>{t.skills.learningTitle}:</strong> {t.skills.learning}
-      </p>
     </Section>
   )
 }

@@ -9,7 +9,7 @@ export function Contact() {
   // Cada contato vira um cartão clicável.
   const items = [
     { label: c.email, value: profile.email, href: `mailto:${profile.email}` },
-    { label: c.whatsapp, value: profile.phoneDisplay, href: profile.whatsappUrl },
+    { label: c.whatsapp, value: c.whatsappAction, href: profile.whatsappUrl },
     { label: c.linkedin, value: 'lucas-madureira', href: profile.linkedinUrl },
     { label: c.github, value: 'Lucasmadudeveloper', href: profile.githubUrl },
   ]

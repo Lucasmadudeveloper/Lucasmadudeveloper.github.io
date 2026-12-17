@@ -17,7 +17,7 @@ export const en: Translations = {
     greeting: "Hi, I'm",
     role: 'Software Developer · OutSystems · .NET · React · Node.js',
     tagline:
-      'I build enterprise applications with OutSystems, and now also with React, TypeScript and Node.js, always focused on solving real business problems.',
+      'I build enterprise applications with OutSystems, React, TypeScript and Node.js, always focused on solving real business problems.',
     viewProjects: 'View projects',
     contact: 'Contact',
     downloadCv: 'Download résumé',
@@ -27,7 +27,7 @@ export const en: Translations = {
     paragraphs: [
       "I'm a software developer based in Belo Horizonte, Brazil, with a degree in Systems Analysis and Development from Centro Universitário UNA. I build, evolve and maintain enterprise applications with OutSystems (Traditional, Reactive and Mobile), SQL, API integrations and web development.",
       'Before tech, I spent years in business management, sales and team leadership. That background helps me understand the customer’s problem before writing the first line of code.',
-      "I also use Artificial Intelligence in my daily development work: I integrate models and tools through APIs and MCP (Model Context Protocol) and build AI-assisted workflows. Now I'm expanding into high-code with React, TypeScript and Node.js, and this website is part of that journey.",
+      "I also use Artificial Intelligence in my daily development work: I integrate models and tools through APIs and MCP (Model Context Protocol) and build AI-assisted workflows. Beyond low-code, I also develop high-code solutions with React, TypeScript, Node.js and .NET.",
     ],
     highlights: [
       { value: '3 years', label: 'building with OutSystems' },
@@ -59,15 +59,13 @@ export const en: Translations = {
         items: ['Git & GitHub', 'Agile methodologies', 'Business rules', 'Technical documentation'],
       },
     ],
-    learningTitle: 'Currently learning',
-    learning: 'React, TypeScript, Node.js and Vite, hands-on, by building projects like this website.',
   },
   projects: {
     title: 'Projects',
     featured: 'Featured project',
     techLabel: 'Tech stack',
     storyLabel: 'Building it',
-    learnedLabel: 'What I learned',
+    highlightsLabel: 'Technical highlights',
     repoLink: 'View on GitHub',
     videoCaption: 'FitTrack demo.',
     videoFallback: 'Your browser could not play this video.',
@@ -89,16 +87,16 @@ export const en: Translations = {
       ],
     },
     portfolio: {
-      name: 'This portfolio: my high-code journey',
+      name: 'This portfolio',
       summary:
-        "This website is both my résumé and my study project in React, TypeScript and Vite. I built it in small steps, each one versioned with Git, to really learn the language and share what I'm learning.",
-      learned: [
-        'Creating and running a project with Vite',
+        'A bilingual personal website that brings together my résumé and projects, built from scratch with React, TypeScript and Vite, versioned with Git and published on GitHub Pages.',
+      highlights: [
         'Reusable React components with TypeScript-typed props',
-        'State with useState and side effects with useEffect',
-        'Custom hooks, like the light and dark theme one',
-        'Context API for the Portuguese and English versions',
-        'CSS with variables, themes and responsive layout',
+        'Portuguese and English versions with the Context API, no extra libraries',
+        'Light and dark theme with a custom hook and saved preference',
+        'Responsive layout with plain CSS and custom properties',
+        'Built with Vite and published on GitHub Pages',
+        'Accessibility: keyboard navigation and screen reader labels',
       ],
     },
     othersTitle: 'More projects on GitHub',
@@ -172,6 +170,7 @@ export const en: Translations = {
     text: "I'm open to new opportunities as an OutSystems or Full Stack developer. Let's talk!",
     email: 'Email',
     whatsapp: 'WhatsApp',
+    whatsappAction: 'Send a message',
     linkedin: 'LinkedIn',
     github: 'GitHub',
     cv: 'Résumé (PDF, in Portuguese)',
