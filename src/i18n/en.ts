@@ -15,17 +15,167 @@ export const en: Translations = {
   },
   hero: {
     greeting: "Hi, I'm",
-    role: 'OutSystems & Full Stack Developer',
+    role: 'Software Developer · OutSystems · .NET · React · Node.js',
+    tagline:
+      'I build enterprise applications with OutSystems, and now also with React, TypeScript and Node.js, always focused on solving real business problems.',
     viewProjects: 'View projects',
     contact: 'Contact',
+    downloadCv: 'Download résumé',
   },
-  sections: {
-    about: 'About me',
-    skills: 'Skills',
-    projects: 'Projects',
-    experience: 'Experience & education',
-    contact: 'Contact',
-    comingSoon: 'Coming soon.',
+  about: {
+    title: 'About me',
+    paragraphs: [
+      "I'm a software developer based in Belo Horizonte, Brazil, with a degree in Systems Analysis and Development from Centro Universitário UNA. I build, evolve and maintain enterprise applications with OutSystems (Traditional, Reactive and Mobile), SQL, API integrations and web development.",
+      'Before tech, I spent years in business management, sales and team leadership. That background helps me understand the customer’s problem before writing the first line of code.',
+      "I also use Artificial Intelligence in my daily development work: I integrate models and tools through APIs and MCP (Model Context Protocol) and build AI-assisted workflows. Now I'm expanding into high-code with React, TypeScript and Node.js, and this website is part of that journey.",
+    ],
+    highlights: [
+      { value: '3 years', label: 'building with OutSystems' },
+      { value: 'Degree', label: 'Systems Analysis, UNA' },
+      { value: 'Brazil', label: 'open to remote or hybrid' },
+    ],
+  },
+  skills: {
+    title: 'Skills',
+    groups: [
+      {
+        title: 'OutSystems',
+        items: ['Traditional', 'Reactive', 'Mobile', 'Forge', 'Layered architecture'],
+      },
+      {
+        title: 'Back end & data',
+        items: ['.NET & C#', 'Node.js', 'SQL', 'REST APIs', 'Systems integration'],
+      },
+      {
+        title: 'Front end',
+        items: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript'],
+      },
+      {
+        title: 'AI & automation',
+        items: ['AI-assisted development', 'MCP (Model Context Protocol)', 'AI workflow automation'],
+      },
+      {
+        title: 'Tools & practices',
+        items: ['Git & GitHub', 'Agile methodologies', 'Business rules', 'Technical documentation'],
+      },
+    ],
+    learningTitle: 'Currently learning',
+    learning: 'React, TypeScript, Node.js and Vite, hands-on, by building projects like this website.',
+  },
+  projects: {
+    title: 'Projects',
+    featured: 'Featured project',
+    techLabel: 'Tech stack',
+    storyLabel: 'Building it',
+    learnedLabel: 'What I learned',
+    repoLink: 'View on GitHub',
+    videoCaption: 'FitTrack demo.',
+    videoFallback: 'Your browser could not play this video.',
+    fittrack: {
+      name: 'FitTrack: HYROX training log',
+      summary:
+        'A web app for HYROX athletes to log workouts, runs and stations, track their progress and prepare for race day.',
+      story: [
+        'I built FitTrack from scratch in OutSystems 11 (Reactive Web), combining two things I enjoy: software development and functional training. The goal was to go beyond tutorials and ship a complete app with real business rules.',
+        'The app is split into three layers: data (Core Services), business rules (Business Logic) and screens (UI). Screens only talk to the business layer, which validates everything and returns clear messages to the user. It taught me a lot about architecture, data modeling and the discipline of publishing each layer in the right order.',
+      ],
+      features: [
+        'Custom sign-up and login with validations',
+        'Dashboard with athlete progress indicators',
+        'Workout sessions: simulations, station work, intervals and brick sessions',
+        'Runs and all 8 HYROX stations, with time, pace, load and RPE',
+        'Totals recalculated automatically on every change',
+        'Profile with division, target race time and photo',
+      ],
+    },
+    portfolio: {
+      name: 'This portfolio: my high-code journey',
+      summary:
+        "This website is both my résumé and my study project in React, TypeScript and Vite. I built it in small steps, each one versioned with Git, to really learn the language and share what I'm learning.",
+      learned: [
+        'Creating and running a project with Vite',
+        'Reusable React components with TypeScript-typed props',
+        'State with useState and side effects with useEffect',
+        'Custom hooks, like the light and dark theme one',
+        'Context API for the Portuguese and English versions',
+        'CSS with variables, themes and responsive layout',
+      ],
+    },
+    othersTitle: 'More projects on GitHub',
+    others: [
+      { repo: 'api-rest-node-typescript', name: 'REST API with Node.js', description: 'A REST API in Node.js, my first step into back-end JavaScript.' },
+      { repo: 'Programa-de-vendas', name: 'Sales program', description: 'A C# application to record and calculate sales.' },
+      { repo: 'Verificador-de-senha', name: 'Password checker', description: 'A C# program that rates password strength.' },
+      { repo: 'Calculadora-', name: 'Calculator', description: 'A simple calculator built in C#.' },
+      { repo: 'calculador-de-media', name: 'Average calculator', description: 'A Python script to calculate averages.' },
+      { repo: 'metas', name: 'Goals', description: 'A JavaScript app to organize goals.' },
+      { repo: 'qr-code', name: 'QR Code generator', description: 'An HTML page to generate QR codes.' },
+      { repo: 'pagina-curriculo', name: 'Résumé page', description: 'My first personal page, in HTML and CSS.' },
+    ],
+  },
+  experience: {
+    title: 'Experience & education',
+    jobsTitle: 'Work experience',
+    jobs: [
+      {
+        role: 'Junior Development Analyst',
+        company: 'Nimbi S/A',
+        period: 'Apr 2025 – Dec 2026 · Remote',
+        description:
+          'Built and maintained OutSystems applications (Traditional, Reactive and Mobile) using agile methodologies. Developed automations and integrations with Artificial Intelligence services, including MCP connections between systems, tools and AI models.',
+      },
+      {
+        role: 'OutSystems Developer',
+        company: 'Vallourec South America',
+        period: 'Jan 2024 – Apr 2025 · Belo Horizonte, hybrid',
+        description:
+          'Enterprise applications with complex logic flows. Built and optimized SQL queries, integrated internal and external APIs and used Forge components, across Reactive, Mobile and Traditional apps.',
+      },
+      {
+        role: 'Business management',
+        company: 'Self-employed',
+        period: 'Aug 2019 – Jan 2024',
+        description: 'Business management, customer service, financial administration and team management.',
+      },
+      {
+        role: 'Assistant manager and sales associate',
+        company: 'Polo Wear',
+        period: 'Nov 2016 – May 2019 · Belo Horizonte',
+        description: 'Supervised the sales team, managed inventory and cash, trained staff and served customers.',
+      },
+      {
+        role: 'Office assistant',
+        company: 'São Geraldo Diesel LTDA',
+        period: 'Jun 2014 – Oct 2016',
+        description: 'Administrative support and customer service.',
+      },
+    ],
+    educationTitle: 'Education',
+    education: {
+      course: 'Systems Analysis and Development (associate degree)',
+      school: 'Centro Universitário UNA',
+      period: 'Feb 2023 – Jun 2025',
+    },
+    certificationsTitle: 'Certifications',
+    certifications: [
+      { name: 'Software engineering models, methods and techniques', issuer: 'UNA', date: 'Dec 2024' },
+      { name: 'Innovation, sustainability and business competitiveness', issuer: 'UNA', date: 'Jun 2024' },
+      { name: 'Usability, web, mobile and game development', issuer: 'UNA', date: 'Apr 2024' },
+      { name: 'Code versioning with Git and GitHub', issuer: 'DIO', date: 'Nov 2023' },
+      { name: 'Python programming: basics', issuer: 'Fundação Bradesco', date: 'May 2023' },
+      { name: 'HTML and CSS in practice', issuer: 'Fundação Bradesco', date: 'May 2023' },
+      { name: 'Build a simple website with HTML, CSS and JavaScript', issuer: 'Fundação Bradesco', date: 'May 2023' },
+    ],
+  },
+  contact: {
+    title: 'Contact',
+    text: "I'm open to new opportunities as an OutSystems or Full Stack developer. Let's talk!",
+    email: 'Email',
+    whatsapp: 'WhatsApp',
+    linkedin: 'LinkedIn',
+    github: 'GitHub',
+    cv: 'Résumé (PDF, in Portuguese)',
+    cvAction: 'Download',
   },
   footer: {
     madeWith: 'Built with React + TypeScript.',
