@@ -20,7 +20,7 @@ export const en: Translations = {
       'I build enterprise applications with OutSystems, React, TypeScript and Node.js, always focused on solving real business problems.',
     viewProjects: 'View projects',
     contact: 'Contact',
-    downloadCv: 'Download résumé',
+    downloadCv: 'Download resume',
     photoAlt: 'Photo of Lucas Madureira smiling',
   },
   about: {
@@ -96,7 +96,7 @@ export const en: Translations = {
     portfolio: {
       name: 'This portfolio',
       summary:
-        'A bilingual personal website that brings together my résumé and projects, built from scratch with React, TypeScript and Vite, versioned with Git and published on GitHub Pages.',
+        'A bilingual personal website that brings together my resume and projects, built from scratch with React, TypeScript and Vite, versioned with Git and published on GitHub Pages.',
       highlights: [
         'Reusable React components with TypeScript-typed props',
         'Portuguese and English versions with the Context API, no extra libraries',
@@ -115,7 +115,7 @@ export const en: Translations = {
       { repo: 'calculador-de-media', name: 'Average calculator', description: 'A Python script to calculate averages.' },
       { repo: 'metas', name: 'Goals', description: 'A JavaScript app to organize goals.' },
       { repo: 'qr-code', name: 'QR Code generator', description: 'An HTML page to generate QR codes.' },
-      { repo: 'pagina-curriculo', name: 'Résumé page', description: 'My first personal page, in HTML and CSS.' },
+      { repo: 'pagina-curriculo', name: 'Resume page', description: 'My first personal page, in HTML and CSS.' },
     ],
   },
   experience: {
@@ -180,7 +180,7 @@ export const en: Translations = {
     whatsappAction: 'Send a message',
     linkedin: 'LinkedIn',
     github: 'GitHub',
-    cv: 'Résumé (PDF, in Portuguese)',
+    cv: 'Resume (PDF, in Portuguese)',
     cvAction: 'Download',
   },
   footer: {
