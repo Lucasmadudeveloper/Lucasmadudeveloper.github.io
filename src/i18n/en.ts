@@ -32,7 +32,7 @@ export const en: Translations = {
       "My goal is to keep growing, both technically and professionally. I'm open to new opportunities and challenges where I can contribute with my experience, learn from strong teams and grow along with the company, whether with OutSystems or on Full Stack projects.",
     ],
     highlights: [
-      { value: '3 years', label: 'building with OutSystems' },
+      { value: '3 years', label: 'building applications' },
       { value: 'Degree', label: 'Systems Analysis, UNA' },
       { value: 'Brazil', label: 'open to remote or hybrid' },
     ],

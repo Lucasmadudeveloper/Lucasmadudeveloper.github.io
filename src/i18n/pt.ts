@@ -31,7 +31,7 @@ export const pt = {
       'Meu objetivo é continuar evoluindo, técnica e profissionalmente. Estou aberto a novas oportunidades e desafios em que eu possa contribuir com a minha experiência, aprender com times fortes e crescer junto com a empresa, seja com OutSystems ou em projetos Full Stack.',
     ],
     highlights: [
-      { value: '3 anos', label: 'desenvolvendo com OutSystems' },
+      { value: '3 anos', label: 'desenvolvendo aplicações' },
       { value: 'ADS', label: 'formado pela UNA' },
       { value: 'BH · MG', label: 'trabalho remoto ou híbrido' },
     ],
