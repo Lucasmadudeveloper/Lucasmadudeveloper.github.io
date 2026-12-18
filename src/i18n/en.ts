@@ -4,7 +4,7 @@ import type { Translations } from './pt'
 // The "Translations" type makes TypeScript check that no key is missing.
 export const en: Translations = {
   meta: {
-    title: 'Lucas Madureira | Developer',
+    title: 'Lucas Madureira | Full Stack Developer',
   },
   nav: {
     about: 'About',
@@ -15,9 +15,9 @@ export const en: Translations = {
   },
   hero: {
     greeting: "Hi, I'm",
-    role: 'Software Developer · OutSystems · .NET · React · Node.js',
+    role: 'Full Stack Developer · OutSystems · React · TypeScript · Node.js · .NET · SQL',
     tagline:
-      'I build enterprise applications with OutSystems, React, TypeScript and Node.js, always focused on solving real business problems.',
+      'Full Stack Developer with 3 years of experience building enterprise applications, from the database to the user interface. I work with OutSystems (Traditional, Reactive and Mobile) and with high-code in React, TypeScript, Node.js and .NET, as well as SQL and API integration.',
     viewProjects: 'View projects',
     contact: 'Contact',
     downloadCv: 'Download resume',
@@ -41,24 +41,28 @@ export const en: Translations = {
     title: 'Skills',
     groups: [
       {
-        title: 'OutSystems',
-        items: ['Traditional', 'Reactive', 'Mobile', 'Forge', 'Layered architecture'],
-      },
-      {
-        title: 'Back end & data',
-        items: ['.NET & C#', 'Node.js', 'SQL', 'REST APIs', 'Systems integration'],
-      },
-      {
         title: 'Front end',
-        items: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript'],
+        items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Vite', 'Responsive layout', 'Accessibility'],
       },
       {
-        title: 'AI & automation',
-        items: ['AI-assisted development', 'MCP (Model Context Protocol)', 'AI workflow automation'],
+        title: 'Back end',
+        items: ['Node.js', 'C# & .NET', 'REST APIs', 'Systems integration'],
+      },
+      {
+        title: 'Databases',
+        items: ['SQL', 'Data modeling', 'Query writing and optimization'],
+      },
+      {
+        title: 'Low-code',
+        items: ['OutSystems 11', 'Traditional', 'Reactive', 'Mobile', 'OutSystems UI', 'Forge', 'Layered architecture'],
+      },
+      {
+        title: 'Artificial Intelligence',
+        items: ['Model integration via API', 'MCP (Model Context Protocol)', 'AI workflow automation'],
       },
       {
         title: 'Tools & practices',
-        items: ['Git & GitHub', 'Agile methodologies', 'Business rules', 'Technical documentation'],
+        items: ['Git', 'GitHub', 'GitHub Pages', 'Agile methodologies', 'Business rules', 'Technical documentation'],
       },
     ],
   },

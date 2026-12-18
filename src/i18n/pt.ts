@@ -3,7 +3,7 @@
 // ter exatamente as mesmas chaves, senão o TypeScript acusa erro.
 export const pt = {
   meta: {
-    title: 'Lucas Madureira | Desenvolvedor',
+    title: 'Lucas Madureira | Desenvolvedor Full Stack',
   },
   nav: {
     about: 'Sobre',
@@ -14,9 +14,9 @@ export const pt = {
   },
   hero: {
     greeting: 'Olá, eu sou',
-    role: 'Desenvolvedor de Software · OutSystems · .NET · React · Node.js',
+    role: 'Desenvolvedor Full Stack · OutSystems · React · TypeScript · Node.js · .NET · SQL',
     tagline:
-      'Desenvolvo aplicações corporativas com OutSystems, React, TypeScript e Node.js, sempre com foco em resolver problemas reais do negócio.',
+      'Desenvolvedor Full Stack com 3 anos de experiência em aplicações corporativas, do banco de dados à interface. Atuo com OutSystems (Traditional, Reactive e Mobile) e com high-code em React, TypeScript, Node.js e .NET, além de SQL e integração de APIs.',
     viewProjects: 'Ver projetos',
     contact: 'Contato',
     downloadCv: 'Baixar currículo',
@@ -40,24 +40,28 @@ export const pt = {
     title: 'Habilidades',
     groups: [
       {
-        title: 'OutSystems',
-        items: ['Traditional', 'Reactive', 'Mobile', 'Forge', 'Arquitetura em camadas'],
-      },
-      {
-        title: 'Back-end e dados',
-        items: ['.NET e C#', 'Node.js', 'SQL', 'APIs REST', 'Integração de sistemas'],
-      },
-      {
         title: 'Front-end',
-        items: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript'],
+        items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Vite', 'Layout responsivo', 'Acessibilidade'],
       },
       {
-        title: 'IA e automação',
-        items: ['IA aplicada ao desenvolvimento', 'MCP (Model Context Protocol)', 'Automação de fluxos com IA'],
+        title: 'Back-end',
+        items: ['Node.js', 'C# e .NET', 'APIs REST', 'Integração de sistemas'],
       },
       {
-        title: 'Ferramentas e métodos',
-        items: ['Git e GitHub', 'Metodologias ágeis', 'Regras de negócio', 'Documentação técnica'],
+        title: 'Banco de dados',
+        items: ['SQL', 'Modelagem de dados', 'Criação e otimização de queries'],
+      },
+      {
+        title: 'Low-code',
+        items: ['OutSystems 11', 'Traditional', 'Reactive', 'Mobile', 'OutSystems UI', 'Forge', 'Arquitetura em camadas'],
+      },
+      {
+        title: 'Inteligência Artificial',
+        items: ['Integração de modelos via API', 'MCP (Model Context Protocol)', 'Automação de fluxos com IA'],
+      },
+      {
+        title: 'Ferramentas e práticas',
+        items: ['Git', 'GitHub', 'GitHub Pages', 'Metodologias ágeis', 'Regras de negócio', 'Documentação técnica'],
       },
     ],
   },
