@@ -28,6 +28,7 @@ export const pt = {
       'Sou desenvolvedor de software em Belo Horizonte (MG), formado em Análise e Desenvolvimento de Sistemas pelo Centro Universitário UNA. Trabalho com desenvolvimento, evolução e manutenção de aplicações corporativas em OutSystems (Traditional, Reactive e Mobile), com SQL, integrações de APIs e desenvolvimento web.',
       'Antes da tecnologia, passei anos em gestão de negócios, vendas e liderança de equipe. Essa bagagem me ajuda a entender o problema do cliente antes de escrever a primeira linha de código.',
       'Também uso Inteligência Artificial no dia a dia do desenvolvimento: integro modelos e ferramentas por APIs e por MCP (Model Context Protocol) e monto fluxos de trabalho apoiados por IA. Além do low-code, desenvolvo em high-code com React, TypeScript, Node.js e .NET.',
+      'Meu objetivo é continuar evoluindo, técnica e profissionalmente. Estou aberto a novas oportunidades e desafios em que eu possa contribuir com a minha experiência, aprender com times fortes e crescer junto com a empresa, seja com OutSystems ou em projetos Full Stack.',
     ],
     highlights: [
       { value: '3 anos', label: 'desenvolvendo com OutSystems' },

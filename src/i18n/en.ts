@@ -29,6 +29,7 @@ export const en: Translations = {
       "I'm a software developer based in Belo Horizonte, Brazil, with a degree in Systems Analysis and Development from Centro Universitário UNA. I build, evolve and maintain enterprise applications with OutSystems (Traditional, Reactive and Mobile), SQL, API integrations and web development.",
       'Before tech, I spent years in business management, sales and team leadership. That background helps me understand the customer’s problem before writing the first line of code.',
       "I also use Artificial Intelligence in my daily development work: I integrate models and tools through APIs and MCP (Model Context Protocol) and build AI-assisted workflows. Beyond low-code, I also develop high-code solutions with React, TypeScript, Node.js and .NET.",
+      "My goal is to keep growing, both technically and professionally. I'm open to new opportunities and challenges where I can contribute with my experience, learn from strong teams and grow along with the company, whether with OutSystems or on Full Stack projects.",
     ],
     highlights: [
       { value: '3 years', label: 'building with OutSystems' },
